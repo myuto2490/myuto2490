@@ -4,6 +4,9 @@
 import datetime as dt, json, math, os, sys, urllib.request
 from html import escape
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from theme import write_pair
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 USER = json.load(open(os.path.join(HERE, "config.json")))["username"]
 FONT = '-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Helvetica,Arial,sans-serif'
@@ -124,12 +127,6 @@ def card(s, lang, today):
 '''
 
 
-def write(name, text):
-    path = os.path.join(HERE, name)
-    old = open(path).read() if os.path.exists(path) else ""
-    if text != old:
-        open(path, "w").write(text)
-    print(f"{'updated' if text != old else 'unchanged'}: {name}")
 
 
 if __name__ == "__main__":
@@ -137,4 +134,4 @@ if __name__ == "__main__":
     s = summarize(fetch_days(), today)
     print(s)
     for lang in TEXT:
-        write(TEXT[lang]["file"], card(s, lang, today))
+        write_pair(HERE, TEXT[lang]["file"], card(s, lang, today))

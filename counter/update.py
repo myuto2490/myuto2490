@@ -5,6 +5,7 @@ import json, os, re, sys, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render import render
+from theme import write_pair
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 cfg = json.load(open(os.path.join(HERE, "config.json")))
@@ -17,11 +18,5 @@ if not m:
 total = int(m.group(1).replace(",", ""))
 views = max(0, total - cfg.get("offset", 0))
 
-out = os.path.join(HERE, "views.svg")
-new = render(views)
-old = open(out).read() if os.path.exists(out) else ""
-if new != old:
-    open(out, "w").write(new)
-    print(f"updated: {views}")
-else:
-    print(f"unchanged: {views}")
+print(f"views: {views}")
+write_pair(HERE, "views.svg", render(views))

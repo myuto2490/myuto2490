@@ -5,6 +5,9 @@
 import json, math, os, sys, urllib.request
 from html import escape
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from theme import write_pair
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 USER = json.load(open(os.path.join(HERE, "config.json")))["username"]
 FONT = '-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif'
@@ -167,16 +170,10 @@ def langs_card(s, top=6):
     return svg(310, 200, "Most used languages", "\n".join(body))
 
 
-def write(name, text):
-    path = os.path.join(HERE, name)
-    old = open(path).read() if os.path.exists(path) else ""
-    if text != old:
-        open(path, "w").write(text)
-    print(f"{'updated' if text != old else 'unchanged'}: {name}")
 
 
 if __name__ == "__main__":
     s = fetch()
     print({k: v for k, v in s.items() if k != "langs"}, "rank:", rank(s))
-    write("stats.svg", stats_card(s))
-    write("langs.svg", langs_card(s))
+    write_pair(HERE, "stats.svg", stats_card(s))
+    write_pair(HERE, "langs.svg", langs_card(s))
