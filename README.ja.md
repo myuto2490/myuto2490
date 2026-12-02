@@ -25,14 +25,8 @@
 ## GitHub の統計
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=myuto2490&show_icons=true&hide_border=true&count_private=true&theme=dark&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9">
-    <img src="https://github-readme-stats.vercel.app/api?username=myuto2490&show_icons=true&hide_border=true&count_private=true&theme=default&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=333333" alt="GitHub stats" height="170">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=myuto2490&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=myuto2490&layout=compact&hide_border=true&theme=default&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=333333" alt="Top languages" height="170">
-  </picture>
+  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats.svg" alt="GitHub stats" height="170">
+  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs.svg" alt="Top languages" height="170">
 </p>
 
 <p align="center">

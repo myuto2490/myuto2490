@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 counter/views.svg
+counter/stats.svg
+counter/langs.svg
