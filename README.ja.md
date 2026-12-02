@@ -23,7 +23,6 @@
   </picture><img src="https://komarev.com/ghpvc/?username=myuto2490" width="1" height="1" alt="">
 </p>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 
 ## 注目のプロジェクト
 
@@ -63,4 +62,3 @@
   <a href="https://github.com/myuto2490/Spectra"><b>詳しく見る</b></a>
 </p>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
