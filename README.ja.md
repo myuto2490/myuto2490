@@ -17,7 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/views.svg" alt="Profile views"><img src="https://komarev.com/ghpvc/?username=myuto2490" width="1" height="1" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/views-dark.svg">
+    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/views.svg" alt="Profile views">
+  </picture><img src="https://komarev.com/ghpvc/?username=myuto2490" width="1" height="1" alt="">
 </p>
 
 <p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
@@ -25,12 +28,21 @@
 ## GitHub の統計
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats.svg" alt="GitHub stats" height="170">
-  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs.svg" alt="Top languages" height="170">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats.svg" alt="GitHub stats" height="170">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs-dark.svg">
+    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs.svg" alt="Top languages" height="170">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-ja.svg" alt="GitHub streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-ja-dark.svg">
+    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-ja.svg" alt="GitHub streak">
+  </picture>
 </p>
 
 ## 注目のプロジェクト
