@@ -4,3 +4,5 @@ __pycache__/
 counter/views.svg
 counter/stats.svg
 counter/langs.svg
+counter/streak.svg
+counter/streak-ja.svg

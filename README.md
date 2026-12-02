@@ -30,10 +30,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=myuto2490&hide_border=true&locale=en&theme=dark&background=0d1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF">
-    <img src="https://streak-stats.demolab.com?user=myuto2490&hide_border=true&locale=en&theme=default&background=FFFFFF&ring=111111&fire=111111&currStreakLabel=111111&sideNums=111111&currStreakNum=111111" alt="GitHub streak">
-  </picture>
+  <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak.svg" alt="GitHub streak">
 </p>
 
 ## Featured Project
