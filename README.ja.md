@@ -25,26 +25,6 @@
 
 <p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 
-## GitHub の統計
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats.svg" alt="GitHub stats" height="170">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs.svg" alt="Top languages" height="170">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-ja-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-ja.svg" alt="GitHub streak">
-  </picture>
-</p>
-
 ## 注目のプロジェクト
 
 <p align="center">

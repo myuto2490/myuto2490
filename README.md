@@ -25,26 +25,6 @@
 
 <p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 
-## GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/stats.svg" alt="GitHub stats" height="170">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/langs.svg" alt="Top languages" height="170">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak-dark.svg">
-    <img src="https://raw.githubusercontent.com/myuto2490/myuto2490/counter/streak.svg" alt="GitHub streak">
-  </picture>
-</p>
-
 ## Featured Project
 
 <p align="center">

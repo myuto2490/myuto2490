@@ -1,0 +1,38 @@
+# 毎日 1 回、main ブランチに小さなコミットを入れて、コントリビューション（草）を付ける。
+# 中身は .github/last-active.txt の日付を書き換えるだけ。
+# 作者は myuto2490 の noreply アドレスなので、本人のコントリビューションとして数えられる。
+# リポジトリが毎日更新されるので、60 日間更新がないと定期実行が止まる GitHub の制限も避けられる。
+name: Daily commit
+
+on:
+  schedule:
+    - cron: "0 3 * * *"  # 毎日 12:00（日本時間）。遅れても同じ日のうちに入るよう昼にしている
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commit
+  cancel-in-progress: false
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Commit today's date
+        run: |
+          today="$(TZ=Asia/Tokyo date +%F)"
+          if [ "$(cat .github/last-active.txt 2>/dev/null)" = "$today" ]; then
+            echo "Already committed today"
+            exit 0
+          fi
+          echo "$today" > .github/last-active.txt
+          git config user.name "myuto2490"
+          git config user.email "192053786+myuto2490@users.noreply.github.com"
+          git add .github/last-active.txt
+          git commit -q -m "Update last active date ($today)"
+          git push -q
+          echo "Committed $today"
